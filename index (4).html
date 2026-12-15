@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My 2027</title>
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<p id="msg" role="status" hidden></p>
+<form id="login" hidden>
+  <h1>My 2027</h1>
+  <input id="email" type="email" placeholder="Email" autocomplete="username" required>
+  <input id="password" type="password" placeholder="Password" autocomplete="current-password" required>
+  <button class="main">Sign in</button>
+</form>
+<div id="app" hidden>
+  <aside>
+    <div class="brand">My 2027<small>School · Income · Health</small></div>
+    <nav></nav>
+    <div class="foot"><button id="theme" type="button">Dark mode</button><button id="out" type="button">Sign out</button></div>
+  </aside>
+  <main id="view"></main>
+  <button id="capture" type="button" class="main">+ Capture</button>
+  <dialog id="quick"></dialog>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js?v=5"></script>
+</body>
+</html>
